@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+   <head>
+      <meta charset="utf-8" />
+      <script src="/js/theme-init.js"></script>
+      <title>LernAssistent Leo</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="icon" href="data:," />
+      <meta name="author" content="Yasmina Öksüz" />
+      <meta name="date" content="2026-02-08" />
+      <link rel="stylesheet" href="../css/styles.css" />
+   </head>
+
+   <body class="rank-page">
+      <div class="page-wrapper">
+         <header class="top-bar">
+            <div class="logo">LernAssistent Leo</div>
+
+            <div class="top-bar-right">
+               <div class="level-area">
+                  <span id="level-label"> Level 1 </span>
+
+                  <progress
+                     id="level-progress"
+                     value="0"
+                     max="100"
+                     aria-label="Fortschritt im aktuellen Level"
+                  ></progress>
+               </div>
+
+               <a href="../profil.html" class="avatar" aria-label="Zum Profil"
+                  >👤
+               </a>
+            </div>
+         </header>
+
+         <main class="choose-rank-content">
+            <a href="../index.html" class="back-link">← Zurück</a>
+
+            <section class="rank-selection" aria-labelledby="class-heading">
+               <h1 id="class-heading">Herzlich Willkommen zum Lernen.</h1>
+               <p class="page-subtitle">
+                  Wir können gleich starten.<br />
+                  Zuerst muss ich wissen: Für welche Klassenstufe möchtest du
+                  lernen?
+               </p>
+
+               <div class="card-grid">
+                  <a
+                     href="rank-6/choose-subject6.html"
+                     class="content-card rank-card"
+                  >
+                     <h2>6. Klasse</h2>
+                     <p>Starte mit Lerninhalten für Klassenstufe 6.</p>
+                  </a>
+
+                  <a
+                     href="rank-7/choose-subject7.html"
+                     class="content-card rank-card"
+                  >
+                     <h2>7. Klasse</h2>
+                     <p>Starte mit Lerninhalten für Klassenstufe 7.</p>
+                  </a>
+
+                  <a
+                     href="rank-8/choose-subject8.html"
+                     class="content-card rank-card"
+                  >
+                     <h2>8. Klasse</h2>
+                     <p>Starte mit Lerninhalten für Klassenstufe 8.</p>
+                  </a>
+               </div>
+
+               <h3>
+                  Du kannst diese Einstellung später noch in deinem Profil
+                  ändern.
+               </h3>
+            </section>
+         </main>
+
+         <footer class="site-footer">
+            <p>&copy; 2026 LernAssistent Leo</p>
+         </footer>
+      </div>
+
+      <script type="module" src="/js/progress/progress-display.js"></script>
+
+      <script src="/js/theme.js"></script>
+   </body>
+</html>

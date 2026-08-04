@@ -1,0 +1,105 @@
+/* ==============================
+   Farben
+============================== */
+
+// Hauptfarben
+$primary: #2d63ff;
+
+// Verlauf / Gradient
+$gradient-start: #2d63ff;
+$gradient-middle: #b000ff;
+$gradient-end: #f0008c;
+
+// Hintergrund & Karten
+$page-bg: #f4f4f4;
+$card-bg: #ffffff;
+$settings-bg: #d9d9d9;
+
+// Text
+$text-main: #111111;
+$text-secondary: #5a5a5a;
+$text-on-dark: #ffffff;
+$text-muted: rgba(0, 0, 0, 0.78);
+
+// Buttons
+$button-bg: #2d63ff;
+$button-text: #ffffff;
+
+// Borders & Schatten
+$border: #d0d0d0;
+$radius: 14px;
+$shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+// Links
+$link: #2d63ff;
+
+// Fachfarben
+$math-color: #2f6df6;
+$english-color: #ecbd00;
+$bio-color: #22c55e;
+
+// Status: abgeschlossen
+$completed-bg: #d4edda;
+$completed-border: #4caf50;
+$completed-text: #1f5f2c;
+
+:root {
+  --primary: #{$primary};
+
+  --gradient-start: #{$gradient-start};
+  --gradient-middle: #{$gradient-middle};
+  --gradient-end: #{$gradient-end};
+
+  --page-bg: #{$page-bg};
+  --card-bg: #{$card-bg};
+  --settings-bg: #{$settings-bg};
+
+  --text-main: #{$text-main};
+  --text-secondary: #{$text-secondary};
+  --text-on-dark: #{$text-on-dark};
+  --text-muted: #{$text-muted};
+
+  --button-bg: #{$button-bg};
+  --button-text: #{$button-text};
+
+  --border: #{$border};
+  --radius: #{$radius};
+  --shadow: #{$shadow};
+
+  --link: #{$link};
+
+  --maxw: 1100px;
+}
+
+html.theme-purple-blue {
+  --primary: #2d63ff;
+
+  --gradient-start: #2d63ff;
+  --gradient-middle: #a020f0;
+  --gradient-end: #f0008c;
+
+  --button-bg: #5b4bdb;
+  --link: #2d63ff;
+}
+
+html.theme-orange-pink {
+  --primary: #ff7a00;
+
+  --gradient-start: #ff9500;
+  --gradient-middle: #ff5e62;
+  --gradient-end: #ee3f9f;
+
+  --button-bg: #ff7a00;
+  --link: #ff477e;
+}
+
+html.theme-green-blue {
+  --primary: #2d63ff;
+
+  --gradient-start: #2d63ff;
+  --gradient-middle: #25bfa9;
+  --gradient-end: #77c943;
+
+  --button-bg: #2d63ff;
+  --link: #2d63ff;
+}

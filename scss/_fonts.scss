@@ -1,0 +1,21 @@
+@use "color-scheme" as *;
+
+.page-heading {
+  max-width: 900px;
+  margin: 0 auto 0.8rem;
+
+  color: $text-main;
+  text-align: center;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  line-height: 1.25;
+}
+
+.page-subtitle {
+  max-width: 750px;
+  margin: 0 auto 2.5rem;
+
+  color: $text-secondary;
+  text-align: center;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.5;
+}

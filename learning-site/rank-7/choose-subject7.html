@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="de">
+   <head>
+      <meta charset="utf-8" />
+      <script src="/js/theme-init.js"></script>
+      <title>LernAssistent Leo</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="icon" href="data:," />
+      <meta name="author" content="Yasmina Öksüz" />
+      <meta name="date" content="2026-02-08" />
+      <link rel="stylesheet" href="/css/styles.css" />
+   </head>
+
+   <body>
+      <div class="page-wrapper">
+         <header class="top-bar">
+            <div class="logo">LernAssistent Leo</div>
+
+            <div class="top-bar-right">
+               <div class="level-area">
+                  <span id="level-label"> Level 1 </span>
+
+                  <progress
+                     id="level-progress"
+                     value="0"
+                     max="100"
+                     aria-label="Fortschritt im aktuellen Level"
+                  ></progress>
+               </div>
+
+               <a href="/profil.html" class="avatar" aria-label="Zum Profil"
+                  >👤
+               </a>
+            </div>
+         </header>
+
+         <main class="choose-subject-content">
+            <a href="../../index.html" class="back-link">← Zurück</a>
+
+            <section
+               class="subject-selection"
+               aria-labelledby="subject-heading"
+            >
+               <h1 id="subject-heading" class="page-heading">
+                  Für welches Fach willst du lernen?
+               </h1>
+
+               <p class="page-subtitle">
+                  Wähle ein Fach aus, um mit dem Lernen zu starten.
+               </p>
+
+               <div class="card-grid">
+                  <a
+                     href="math7.html"
+                     class="content-card subject-card subject-math"
+                  >
+                     <div class="card-top">
+                        <span class="card-icon" aria-hidden="true">
+                           <svg
+                              viewBox="0 0 24 24"
+                              width="30"
+                              height="30"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                           >
+                              <rect
+                                 x="4"
+                                 y="2"
+                                 width="16"
+                                 height="20"
+                                 rx="2"
+                              ></rect>
+                              <line x1="8" y1="6" x2="16" y2="6"></line>
+                              <line x1="8" y1="14" x2="8" y2="14"></line>
+                              <line x1="12" y1="14" x2="12" y2="14"></line>
+                              <line x1="16" y1="14" x2="16" y2="14"></line>
+                              <line x1="8" y1="18" x2="8" y2="18"></line>
+                              <line x1="12" y1="18" x2="12" y2="18"></line>
+                           </svg>
+                        </span>
+                     </div>
+                     <div class="card-body">
+                        <h2>Mathematik</h2>
+                        <p>
+                           Terme, Gleichungen, rationale Zahlen (negative
+                           Zahlen), Dreieckskonstruktionen in der Geometrie,
+                           Prozent- und Zinsrechnung
+                        </p>
+                     </div>
+                  </a>
+
+                  <a
+                     href="eng7.html"
+                     class="content-card subject-card subject-english"
+                  >
+                     <div class="card-top">
+                        <span class="card-icon" aria-hidden="true">
+                           <svg
+                              viewBox="0 0 24 24"
+                              width="30"
+                              height="30"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                           >
+                              <circle cx="12" cy="12" r="10"></circle>
+                              <line x1="2" y1="12" x2="22" y2="12"></line>
+                              <path
+                                 d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"
+                              ></path>
+                           </svg>
+                        </span>
+                     </div>
+                     <div class="card-body">
+                        <h2>Englisch</h2>
+                        <p>
+                           Grammatik, Englische Zeiten, Wörter und Wortarten,
+                           Textverständnis
+                        </p>
+                     </div>
+                  </a>
+
+                  <a
+                     href="bio7.html"
+                     class="content-card subject-card subject-bio"
+                  >
+                     <div class="card-top">
+                        <span class="card-icon" aria-hidden="true">
+                           <svg
+                              viewBox="0 0 24 24"
+                              width="30"
+                              height="30"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                           >
+                              <path d="M9 2h6"></path>
+                              <path
+                                 d="M10 2v6.5L5 18a2 2 0 0 0 1.8 2.9h10.4A2 2 0 0 0 19 18l-5-9.5V2"
+                              ></path>
+                           </svg>
+                        </span>
+                     </div>
+                     <div class="card-body">
+                        <h2>Biologie</h2>
+                        <p>
+                           Die Zelle: Der Baustein des Lebens, Fotosynthese und
+                           Pflanzen, Der menschliche Körper, Ökologie: Tiere und
+                           Umwelt
+                        </p>
+                     </div>
+                  </a>
+               </div>
+            </section>
+         </main>
+
+         <footer class="site-footer">
+            <p>&copy; 2026 LernAssistent Leo</p>
+         </footer>
+      </div>
+
+      <script type="module" src="/js/progress/progress-display.js"></script>
+
+      <script src="/js/theme.js"></script>
+   </body>
+</html>

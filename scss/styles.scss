@@ -1,0 +1,18 @@
+/* styles.scss - Hauptdatei (ITCSS Struktur) */
+
+// 1. SETTINGS - Variablen, Farben
+@use 'color-scheme';
+
+@use 'fonts';
+
+
+@use 'home';
+@use 'profil';
+@use 'top-bar';
+@use 'choose-rank';
+@use 'components';
+@use 'choose-subject';
+@use 'base';
+@use 'choose-topic';
+@use 'learning-view';
+@use 'topic-sites';

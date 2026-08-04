@@ -1,0 +1,175 @@
+@use "color-scheme" as *;
+
+body.subject-page {
+  height: 100vh;
+  overflow: hidden;
+  background-color: $card-bg;
+}
+
+.subject-page {
+  .page-wrapper {
+    height: 100vh;
+  }
+
+  .site-footer {
+    color: $text-main;
+  }
+}
+
+.choose-subject-content {
+  position: relative;
+
+  flex: 1;
+  min-height: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  width: 100%;
+  padding: 3.5rem 2rem 1rem;
+  overflow: hidden;
+
+  .back-link {
+    position: absolute;
+    top: 1rem;
+    left: 1.5rem;
+  }
+}
+
+.subject-selection {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.subject-card {
+  min-height: 380px;
+
+  background-color: $card-bg;
+  color: $text-main;
+  box-shadow: $shadow;
+
+  .card-top {
+    flex: 1;
+    min-height: 210px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 1.5rem;
+  }
+
+  .card-icon {
+    width: 82px;
+    height: 82px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+    color: $text-on-dark;
+
+    svg {
+      width: 34px;
+      height: 34px;
+      stroke-width: 1.4;
+    }
+  }
+
+  .card-body {
+    min-height: 150px;
+    padding: 1.8rem 2rem 2rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    text-align: center;
+
+    h2 {
+      margin: 0 0 0.8rem;
+      font-size: 1.5rem;
+    }
+
+    p {
+      margin: 0;
+      color: $text-secondary;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+  }
+}
+
+.subject-math {
+  .card-top {
+    background-color: rgba($math-color, 0.12);
+  }
+
+  .card-icon {
+    background-color: $math-color;
+  }
+}
+
+.subject-english {
+  .card-top {
+    background-color: rgba($english-color, 0.15);
+  }
+
+  .card-icon {
+    background-color: $english-color;
+  }
+}
+
+.subject-bio {
+  .card-top {
+    background-color: rgba($bio-color, 0.12);
+  }
+
+  .card-icon {
+    background-color: $bio-color;
+  }
+}
+
+@media (max-height: 760px) and (min-width: 801px) {
+  .subject-card {
+    min-height: 270px;
+
+    .card-top {
+      min-height: 135px;
+    }
+
+    .card-icon {
+      width: 62px;
+      height: 62px;
+    }
+
+    .card-body {
+      min-height: 115px;
+      padding: 1rem;
+    }
+  }
+
+  .page-subtitle {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 800px) {
+  body.subject-page {
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .subject-page .page-wrapper {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .choose-subject-content {
+    justify-content: flex-start;
+    overflow: visible;
+  }
+}

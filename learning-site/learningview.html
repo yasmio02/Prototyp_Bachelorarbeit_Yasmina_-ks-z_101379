@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+   <head>
+      <meta charset="utf-8" />
+      <script src="/js/theme-init.js"></script>
+      <title>LernAssistent Leo</title>
+
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+      <link rel="icon" href="data:," />
+
+      <meta name="author" content="Yasmina Öksüz" />
+      <meta name="date" content="2026-02-08" />
+
+      <link rel="stylesheet" href="/css/styles.css" />
+   </head>
+
+   <body class="learning-page">
+      <div class="page-wrapper">
+         <header class="top-bar">
+            <div class="logo">LernAssistent Leo</div>
+
+            <div class="top-bar-right">
+               <div class="level-area">
+                  <span id="level-label"> Level 1 </span>
+
+                  <progress
+                     id="level-progress"
+                     value="0"
+                     max="100"
+                     aria-label="Fortschritt im aktuellen Level"
+                  ></progress>
+               </div>
+
+               <a href="/profil.html" class="avatar" aria-label="Zum Profil">
+                  👤
+               </a>
+            </div>
+         </header>
+
+         <main class="learning-view">
+            <a href="javascript:history.back()" class="back-link"> ← Zurück </a>
+
+            <div class="learning-layout">
+               <section class="learning-main" aria-labelledby="topic-heading">
+                  <p id="learning-category" class="learning-category">
+                     Mathematik · 6. Klasse
+                  </p>
+
+                  <h1 id="topic-heading">Bruchrechnung</h1>
+
+                  <h2 id="learning-type">Lernart</h2>
+
+                  <p id="learning-description" class="learning-description"></p>
+
+                  <div
+                     id="content-area"
+                     class="content-area"
+                     aria-live="polite"
+                  >
+                     <p>Der Inhalt wird geladen.</p>
+                  </div>
+               </section>
+
+               <aside class="ai-sidebar" aria-labelledby="ai-help-heading">
+                  <div class="ai-help">
+                     <h2 id="ai-help-heading">KI-Lernhilfe</h2>
+
+                     <div class="ai-help-buttons">
+                        <button
+                           id="simplify-button"
+                           class="ai-action-button"
+                           type="button"
+                        >
+                           🤖 Einfacher erklären
+                        </button>
+
+                        <button
+                           id="hint-button"
+                           class="ai-action-button"
+                           type="button"
+                        >
+                           💡 Hinweis geben
+                        </button>
+                     </div>
+                  </div>
+
+                  <div
+                     id="ai-result-card"
+                     class="ai-result-card"
+                     aria-live="polite"
+                     hidden
+                  >
+                  
+
+                     <p id="ai-response"></p>
+                  </div>
+               </aside>
+            </div>
+         </main>
+
+         <footer class="site-footer">
+            <p>&copy; 2026 LernAssistent Leo</p>
+         </footer>
+      </div>
+      <script type="module" src="../../js/learningview.js"></script>
+
+      <script type="module" src="/js/progress/progress-display.js"></script>
+
+      <script src="/js/theme.js"></script>
+   </body>
+</html>

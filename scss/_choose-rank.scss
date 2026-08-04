@@ -1,0 +1,134 @@
+@use "color-scheme" as *;
+
+body.rank-page {
+  height: 100vh;
+  overflow: hidden;
+  background-color: $card-bg;
+}
+
+.rank-page {
+  .page-wrapper {
+    height: 100vh;
+  }
+
+  .site-footer {
+    color: $text-main;
+  }
+}
+
+.choose-rank-content {
+  position: relative;
+
+  flex: 1;
+  min-height: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  width: 100%;
+  padding: 3.5rem 2rem 1rem;
+  overflow: hidden;
+
+  .back-link {
+    position: absolute;
+    top: 1rem;
+    left: 1.5rem;
+  }
+}
+
+.rank-selection {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.rank-selection .page-subtitle {
+  margin-bottom: 2rem;
+}
+
+.rank-card {
+  min-height: 240px;
+  padding: 2rem;
+
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  text-align: center;
+  box-shadow: $shadow;
+
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 2rem;
+    color: white;
+  }
+
+  p {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    color: white;
+  }
+
+  &:nth-child(1) {
+    background-color: var(--gradient-start);
+  }
+
+  &:nth-child(2) {
+    background-color: var(--gradient-middle);
+  }
+
+  &:nth-child(3) {
+    background-color: var(--gradient-end);
+  }
+}
+
+.rank-note {
+  margin: 1.5rem 0 0;
+  color: $text-secondary;
+  font-size: 0.9rem;
+}
+
+@media (max-height: 700px) and (min-width: 801px) {
+  .rank-card {
+    min-height: 145px;
+    padding: 1rem;
+
+    h2 {
+      margin-bottom: 0.6rem;
+      font-size: 1.6rem;
+    }
+
+    p {
+      font-size: 0.9rem;
+    }
+  }
+
+  .rank-selection .page-subtitle {
+    margin-bottom: 1.2rem;
+  }
+
+  .rank-note {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 800px) {
+  body.rank-page {
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .rank-page .page-wrapper {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .choose-rank-content {
+    justify-content: flex-start;
+    overflow: visible;
+  }
+}

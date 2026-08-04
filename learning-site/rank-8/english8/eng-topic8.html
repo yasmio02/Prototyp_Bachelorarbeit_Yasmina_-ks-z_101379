@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+   <head>
+      <meta charset="utf-8" />
+      <script src="/js/theme-init.js"></script>
+      <title>LernAssistent Leo</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="icon" href="data:," />
+      <meta name="author" content="Yasmina Öksüz" />
+      <meta name="date" content="2026-02-08" />
+      <link rel="stylesheet" href="/css/styles.css" />
+   </head>
+
+   <body>
+      <div class="page-wrapper">
+         <header class="top-bar">
+            <div class="logo">LernAssistent Leo</div>
+
+            <div class="top-bar-right">
+               <div class="level-area">
+                  <span id="level-label"> Level 1 </span>
+
+                  <progress
+                     id="level-progress"
+                     value="0"
+                     max="100"
+                     aria-label="Fortschritt im aktuellen Level"
+                  ></progress>
+               </div>
+
+               <a href="/profil.html" class="avatar" aria-label="Zum Profil"
+                  >👤
+               </a>
+            </div>
+         </header>
+
+         <main class="main-content">
+            <a id="back-link" href="#" class="back-link"> ← Zurück </a>
+            <p id="topic-category" class="learning-category"></p>
+
+            <h1 id="topic-heading">Letzte Frage: Wie möchtest du lernen?</h1>
+
+            <div class="learning-type-options">
+               <a id="read-link" href="#"> 📖 Lesen </a>
+
+               <a id="quiz-link" href="#"> ❓ Quiz </a>
+
+               <a id="gaptext-link" href="#"> 📝 Lückentext </a>
+            </div>
+         </main>
+
+         <footer class="site-footer">
+            <p>&copy; 2026 LernAssistent Leo</p>
+         </footer>
+      </div>
+
+      <script type="module" src="/js/topic.js"></script>
+
+      <script type="module" src="/js/progress/progress-display.js"></script>
+
+      <script src="/js/theme.js"></script>
+   </body>
+</html>

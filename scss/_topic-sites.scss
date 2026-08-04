@@ -1,0 +1,52 @@
+@use "color-scheme" as *;
+
+.learning-type-options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.learning-type-options a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 450px;
+  padding: 1.25rem 1.5rem;
+
+  border: 1px solid $text-secondary;
+  border-radius: 12px;
+
+  background-color: $card-bg;
+  text-decoration: none;
+  font-size: 1.15rem;
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.learning-type-options a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.main-content {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  padding: 4rem 2rem 2rem;
+
+  .back-link {
+    position: absolute;
+    top: 1rem;
+    left: 1.5rem;
+  }
+}
+
+#class-heading {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}

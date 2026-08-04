@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+   <head>
+      <meta charset="utf-8" />
+      <script src="js/theme-init.js"></script>
+      <title>LernAssistent Leo</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="icon" href="data:," />
+      <meta name="author" content="Yasmina Öksüz" />
+      <meta name="date" content="2026-02-08" />
+      <link rel="stylesheet" href="css/styles.css" />
+   </head>
+
+   <body class="profil-page">
+      <div class="page-wrapper">
+         <header class="top-bar">
+            <div class="logo">LernAssistent Leo</div>
+
+            <div class="top-bar-right">
+               <div class="level-area">
+                  <span id="level-label"> Level 1 </span>
+
+                  <progress
+                     id="level-progress"
+                     value="0"
+                     max="100"
+                     aria-label="Fortschritt im aktuellen Level"
+                  ></progress>
+               </div>
+
+               <a href="profil.html" class="avatar" aria-label="Zum Profil"
+                  >👤</a
+               >
+            </div>
+         </header>
+
+         <main class="profil-content">
+            <a href="javascript:history.back()" class="back-link"> ← Zurück </a>
+
+            <section class="my-profil" aria-labelledby="profil-heading">
+               <div class="profile-header">
+                  <div class="avatar-large">👤</div>
+                  <div>
+                     <h1 id="profil-heading">Mein Profil</h1>
+                     <p id="profile-grade">7. Klasse</p>
+                     <!-- Das soll sich verändern wenn man auswählt welche Klasse man ist -->
+                  </div>
+               </div>
+
+               <!-- Auszeichnungen -->
+               <section class="awards" aria-labelledby="award-heading">
+                  <h2 id="award-heading">Auszeichnungen</h2>
+
+                  <div class="awards-grid">
+                     <div class="award-card total-points-card">
+                        <strong id="total-points">0</strong>
+                        <span>Gesamtpunktzahl</span>
+                     </div>
+
+                     <div class="award-card level-card">
+                        <strong id="profile-level">1</strong>
+                        <span>Level</span>
+                     </div>
+
+                     <div class="award-card topic-card">
+                        <strong id="completed-topics">0</strong>
+                        <span>Abgeschlossene Themen</span>
+                     </div>
+
+                     <div class="award-card streak-card">
+                        <strong>0</strong>
+                        <!-- Das soll sich verändern mit der Zeit -->
+                        <span>Lernstreak</span>
+                     </div>
+                  </div>
+               </section>
+
+               <section
+                  class="settings"
+                  aria-labelledby="class-settings-heading"
+               >
+                  <h2 id="class-settings-heading">Klassenauswahl</h2>
+
+                  <div class="setting-block">
+                     <h3>Klassenstufe</h3>
+                     <div class="option-group" id="class-options">
+                        <button class="option" data-grade="6">6. Klasse</button>
+                        <button class="option" data-grade="7">7. Klasse</button>
+                        <button class="option" data-grade="8">8. Klasse</button>
+                     </div>
+                  </div>
+               </section>
+
+               <!-- Fachfortschritt -->
+               <section class="progress" aria-labelledby="subject-progress">
+                  <h2 id="subject-progress">Lernfortschritt</h2>
+
+                  <div class="progress-list">
+                     <label for="mathclass">Mathematik</label>
+                     <progress id="mathclass" value="0" max="100"></progress>
+                     <span id="math-percent"> 0% </span>
+
+                     <label for="bioclass">Biologie</label>
+                     <progress id="bioclass" value="0" max="100"></progress>
+                     <span id="bio-percent"> 0% </span>
+
+                     <label for="englischclass">Englisch</label>
+                     <progress
+                        id="englischclass"
+                        value="0"
+                        max="100"
+                     ></progress>
+                     <span id="english-percent"> 0% </span>
+                  </div>
+               </section>
+
+               <!--Einstellungen -->
+               <section class="settings" aria-labelledby="settings-heading">
+                  <h2 id="settings-heading">Weitere Einstellungen</h2>
+
+                  <!-- Farbschema -->
+                  <div class="setting-block">
+                     <h3>Farbschema auswählen</h3>
+
+                     <div class="option-group">
+                        <button
+                           class="option"
+                           data-theme="theme-purple-blue"
+                           type="button"
+                        >
+                           Lila/Blau
+                        </button>
+
+                        <button
+                           class="option"
+                           data-theme="theme-orange-pink"
+                           type="button"
+                        >
+                           Orange/Pink
+                        </button>
+
+                        <button
+                           class="option"
+                           data-theme="theme-green-blue"
+                           type="button"
+                        >
+                           Blau/Grün
+                        </button>
+                     </div>
+                  </div>
+               </section>
+            </section>
+         </main>
+
+         <footer class="site-footer">
+            <p>&copy; 2026 LernAssistent Leo</p>
+         </footer>
+      </div>
+
+      <script src="js/settings-switch.js"></script>
+
+      <script type="module" src="/js/progress/progress-display.js"></script>
+
+      <script type="module" src="/js/profil.js"></script>
+
+      <script src="js/theme.js"></script>
+   </body>
+</html>
